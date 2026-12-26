@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b63d3">
+  <meta name="description" content="A simple offline-friendly place for your notes.">
+  <title>Notes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header><span class="brand-mark" aria-hidden="true">N</span><div><h1>Notes</h1><p class="subtitle">A quiet place for your thoughts.</p></div></header>
+    <p id="offline-message" class="offline" role="status" hidden>You are offline. Your notes are still here.</p>
+    <form id="note-form">
+      <label for="note-input">Write a note</label>
+      <textarea id="note-input" rows="4" placeholder="What would you like to remember?" required></textarea>
+      <button type="submit">Add note</button>
+    </form>
+    <section aria-labelledby="notes-heading"><div class="section-heading"><h2 id="notes-heading">Your notes</h2><span id="note-count" class="count"></span></div><ul id="notes-list" aria-live="polite"></ul><p id="empty-state" class="empty">Your notes will appear here.</p></section>
+  </main>
+</body>
+</html>
